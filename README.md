@@ -16,7 +16,4 @@ A lightweight browser arcade game where you swat bugs to protect the animals in 
 
 ## Built With
 - HTML, CSS, and JavaScript (hosted on GitHub Pages)
-## License & Rights
-©️ 2027 fishoilmrg-pixel. All rights reserved.
 
-Viewing this repository on GitHub is permitted for personal inspection, but no permission is granted to copy, modify, redistribute, publish, or commercially exploit the source code, artwork, audio, or derivative builds without prior written consent.
